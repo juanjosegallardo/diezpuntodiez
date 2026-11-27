@@ -1,11 +1,9 @@
 (async function(){
 
-
-alert("Paso 1");
     const campo = document.getElementById('id_quizpassword');
     const contenedor = document.getElementById('id_passwordheadercontainer');
     const busqueda = document.querySelector('#page-navbar li')?.innerText.trim();
-    alert('{{ $parametros["test"] }}')
+    alert('{{ $parametros["asignatura"] }}')
     claves = {
         @foreach ( $claves as $clave )
             '{{ $clave["codigo_materia"] }}' :'{{ $clave["codigo_examen"] }}',
@@ -22,11 +20,17 @@ alert("Paso 1");
         else
         {
             
+            if( busqueda != '{{ $parametros["asignatura"] }}')
+            {
+                alert("Seleccionaste {{ $parametros["asignatura"] }} comprueba que sea el examen correcto");
+                return;
+            }
             document.querySelector('#page-navbar li');
             contenedor.classList.add('hide');
             const legendContrasena = document.querySelector('#id_passwordheader h3');
             legendContrasena.textContent = 'Contraseña agregada haz clic en iniciar intento';
             campo.value = claves[busqueda];
+            alert(campo.value);
         }
 
 

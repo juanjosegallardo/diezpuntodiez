@@ -11,7 +11,7 @@
     <string>{{ request()->boolean('respaldo') ? $actividad["url_respaldo"] : $actividad["url"] }}</string>
 
     <key>customParams</key>
-    <string>http://10.10.10.10:8000/api/scripts/123?test=averquepasa</string>
+    <string>http://10.10.10.10:8000/api/scripts/123?asignatura={{ $actividad["asignatura"] }}</string>
     <key>startURL</key>
     <string>http://10.10.10.10:8000/cecytego</string>
 
