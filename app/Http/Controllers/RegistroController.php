@@ -65,7 +65,7 @@ class RegistroController extends Controller
         $anio =  $request->anio;
         $dia =  $request->dia;
 
-        $actividades = Actividad::filtrarFecha($dia, $mes, $anio)->get();
+        $actividades = Actividad::filtrarFecha($dia, $mes, $anio)->where("tipo", "practica")->get();
         //return response()->json($registros);
         //return $registros;
         $pdf = Pdf::loadView('reported', compact('actividades'))->setPaper('letter', 'landscape');

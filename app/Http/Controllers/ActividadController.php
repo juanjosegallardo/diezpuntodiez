@@ -29,6 +29,7 @@ class ActividadController extends Controller
             'fecha_entrada <= NOW()
             AND DATE_ADD(fecha_entrada, INTERVAL duracion MINUTE) >= NOW()'
         )
+        ->where("tipo", "examen")
         ->orderBy('nombre', 'ASC')->get();
         return response()
             ->view('lanzador', ['actividades' => $actividades]);

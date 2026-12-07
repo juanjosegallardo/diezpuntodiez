@@ -302,7 +302,7 @@ textarea { min-height: 100px; resize: vertical; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   #btn_enviar:hover, #btn_enviar:hover:not(:disabled) svg, .form-back:hover svg { transform: none; }
 }
-@media (forced-colors: active) {
+  @media (forced-colors: active) {
   select { appearance: auto; background-image: none; }
   body::before, body::after, #formulario::before, #formulario::after, #btn_enviar::before { display: none; }
   input:not([type='hidden']):focus, select:focus, textarea:focus { outline: 2px solid Highlight; outline-offset: 2px; }
