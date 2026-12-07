@@ -316,7 +316,11 @@
         </span>
 
     </footer>
-
+    <script>
+        setTimeout(()=>{
+            location.href  = "http://10.10.10.10"
+        },30000)
+    </script>
 </body>
 </html>
 

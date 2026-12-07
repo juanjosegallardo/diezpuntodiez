@@ -26,7 +26,7 @@ class ScriptController extends Controller
             ["codigo_materia" => "ESP-PGA", "codigo_examen" => "6250"],
             ["codigo_materia" => "ESP-PIND", "codigo_examen" => "5374"],
             ["codigo_materia" => "ESP-PA", "codigo_examen" => "4394"],
-            ["codigo_materia" => "PFIII-PROG", "codigo_examen" => "9374"],
+            ["codigo_materia" => "PFIII-PGR", "codigo_examen" => "9374"],
             ["codigo_materia" => "ESP-QIND", "codigo_examen" => "1507"],
             ["codigo_materia" => "ESP-SPA", "codigo_examen" => "5489"],
 
@@ -42,7 +42,7 @@ class ScriptController extends Controller
             ["codigo_materia" => "III-LCOM", "codigo_examen" => "9438"],
             ["codigo_materia" => "III-PMAT", "codigo_examen" => "5140"],
             ["codigo_materia" => "III-CNET", "codigo_examen" => "8607"],
-            ["codigo_materia" => "III-PIFH", "codigo_examen" => "4389"],
+            ["codigo_materia" => "III-PFIH", "codigo_examen" => "4389"],
 
             // 3ER SEMESTRE GENERAL
             ["codigo_materia" => "III-LYC-G", "codigo_examen" => "7471"],
@@ -65,21 +65,27 @@ class ScriptController extends Controller
             ["codigo_materia" => "V-REE", "codigo_examen" => "6078"],
             ["codigo_materia" => "V-AA", "codigo_examen" => "4107"],
             ["codigo_materia" => "V-APM", "codigo_examen" => "5517"],
-            ["codigo_materia" => "V-CHCT", "codigo_examen" => "2905"],
+            ["codigo_materia" => "PV-CHCT", "codigo_examen" => "2905"],
             ["codigo_materia" => "V-DT", "codigo_examen" => "6063"],
             ["codigo_materia" => "V-IHN", "codigo_examen" => "8309"],
             ["codigo_materia" => "PV-MEOR", "codigo_examen" => "4188"],
             ["codigo_materia" => "V-MEF", "codigo_examen" => "3507"],
             ["codigo_materia" => "V-EPS", "codigo_examen" => "7069"],
             ["codigo_materia" => "V-HSP", "codigo_examen" => "7226"],
+            ["codigo_materia" => "PV-MEFI", "codigo_examen" => "3507"],
+            
 
             // 5TO SEMESTRE ESPECIALIDAD SyMEC
             //["codigo_materia" => "V-SyMEC", "codigo_examen" => "7160"],
-            ["codigo_materia" => "V-SyMEC", "codigo_examen" => "4154"],
+            ["codigo_materia" => "V-SyMEC", "codigo_examen" => "7503"],
 
             // 5TO SEMESTRE ESPECIALIDAD PROGRAMACIÓN
             ["codigo_materia" => "V-PROG-M4S1", "codigo_examen" => "3186"],
             ["codigo_materia" => "V-PROG-M4S2", "codigo_examen" => "1430"],
+
+            ["codigo_materia" => "PFIII-PIA", "codigo_examen" => "4394"],
+
+            
         ];
 
 

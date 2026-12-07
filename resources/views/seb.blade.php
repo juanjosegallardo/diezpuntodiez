@@ -6,7 +6,7 @@
     <string>SEB_Win_2.1.1</string>
 
     <key>pageTitle</key>
-    <string>Mi Aula Primero</string>
+    <string>{{  $actividad["nombre"] }}</string>
     <key>examURL</key>
     <string>{{ request()->boolean('respaldo') ? $actividad["url_respaldo"] : $actividad["url"] }}</string>
 

@@ -3,7 +3,6 @@
     const campo = document.getElementById('id_quizpassword');
     const contenedor = document.getElementById('id_passwordheadercontainer');
     const busqueda = document.querySelector('#page-navbar li')?.innerText.trim();
-    alert('{{ $parametros["asignatura"] }}')
     claves = {
         @foreach ( $claves as $clave )
             '{{ $clave["codigo_materia"] }}' :'{{ $clave["codigo_examen"] }}',
@@ -30,7 +29,6 @@
             const legendContrasena = document.querySelector('#id_passwordheader h3');
             legendContrasena.textContent = 'Contraseña agregada haz clic en iniciar intento';
             campo.value = claves[busqueda];
-            alert(campo.value);
         }
 
 
