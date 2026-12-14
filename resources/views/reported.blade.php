@@ -12,7 +12,7 @@
     }
     header {
         position: fixed;
-        top: -160px;
+        top: -158px;
         left: 0;
         right: 0;
         text-align: center;
@@ -168,9 +168,12 @@
         <td class="sin-borde" style="width: 50%; text-align: center; vertical-align: top; padding: 0 20px;">
             <div style="font-weight: bold; margin-bottom: 38px;">
                 ELABORÓ
+                       
             </div>
-
-            <div style="border-top: 1px solid #000; width: 70%; margin: 0 auto 4px auto;"></div>
+            <div>Juan José Gallardo Mendoza</div>
+            <div style="border-top: 1px solid #000; width: 70%; margin: 0 auto 4px auto;">
+        
+            </div>
 
             <div style="font-size: 8px;">
                 Nombre y firma<br>
@@ -184,7 +187,7 @@
             <div style="font-weight: bold; margin-bottom: 38px;">
                 REVISÓ
             </div>
-
+            <div>Norma Arellano Juárez</div>
             <div style="border-top: 1px solid #000; width: 70%; margin: 0 auto 4px auto;"></div>
 
             <div style="font-size: 8px;">

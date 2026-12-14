@@ -165,7 +165,15 @@
 
           if(data && data.actividad && data.actividad.url)
           {
-            location.href=data.actividad.url;
+            if(data.actividad.tipo=="examen")
+            {
+              location.href=`seb://10.10.10.10:8000/actividades/${data.actividad.id}/seb`;
+            }
+            else
+            {
+              location.href=data.actividad.url;
+            }
+            
           }
           else
           {
