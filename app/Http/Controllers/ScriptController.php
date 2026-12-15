@@ -72,10 +72,11 @@ class ScriptController extends Controller
             ["codigo_materia" => "V-MEF", "codigo_examen" => "2498"],
             ["codigo_materia" => "V-EPS", "codigo_examen" => "5849"],
             ["codigo_materia" => "V-HSP", "codigo_examen" => "7226"], // Sin correspondencia clara
-            ["codigo_materia" => "PV-MEFI", "codigo_examen" => "3507"], // Sin correspondencia
+            ["codigo_materia" => "PV-MEFI", "codigo_examen" => "2498"], 
 
             // 5TO SEMESTRE ESPECIALIDAD SyMEC
-            ["codigo_materia" => "V-SyMEC", "codigo_examen" => "7503"], // Revisar: hay dos módulos
+            //["codigo_materia" => "V-SyMEC", "codigo_examen" => "8923"], // clasifica
+            ["codigo_materia" => "V-SyMEC", "codigo_examen" => "4319"], // diseña
 
             // 5TO SEMESTRE ESPECIALIDAD PROGRAMACIÓN
             ["codigo_materia" => "V-PROG-M4S1", "codigo_examen" => "7492"],
